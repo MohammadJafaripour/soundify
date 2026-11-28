@@ -21,7 +21,9 @@ Future<void> main() async {
   await JustAudioBackground.init(
     androidNotificationChannelId: 'ir.mohammadjafaripour.soundify.playback',
     androidNotificationChannelName: 'پخش موسیقی Soundify',
+    androidNotificationIcon: 'drawable/soundify_notification',
     androidNotificationOngoing: true,
+    androidStopForegroundOnPause: false,
     artDownscaleWidth: 512,
     artDownscaleHeight: 512,
   );
