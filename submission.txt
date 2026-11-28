@@ -1,0 +1,13 @@
+Soundify — تحویل پروژهٔ برنامه‌نویسی موبایل
+
+مخزن سورس
+https://github.com/MohammadJafaripour/soundify
+
+راهنمای اجرا و مستندات
+https://github.com/MohammadJafaripour/soundify/blob/main/README.md
+
+APK امضاشدهٔ نسخهٔ v1.0.0 برای arm64-v8a
+https://github.com/MohammadJafaripour/soundify/releases/download/v1.0.0/app-release.apk
+
+ویدیوی تست روی گوشی — ۲ دقیقه و ۶ ثانیه
+https://github.com/MohammadJafaripour/soundify/releases/download/v1.0.0/soundify-demo.mp4
