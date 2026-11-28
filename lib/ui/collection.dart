@@ -146,7 +146,7 @@ class _FavoritesTab extends StatelessWidget {
   Widget build(BuildContext context) {
     final favorites = context.read<MusicLibrary>().favorites;
     return RefreshIndicator(
-      onRefresh: () => favorites.feed.load(reset: true),
+      onRefresh: () => favorites.sync(reset: true),
       child: ListView(
         key: const PageStorageKey('favorites'),
         physics: const AlwaysScrollableScrollPhysics(),

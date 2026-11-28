@@ -249,6 +249,21 @@ void main() {
     expect(favorites.pending(item), isFalse);
   });
 
+  test('favorite membership covers pages beyond the first', () async {
+    final later = _track('page-two');
+    final favorites = Favorites(
+      (_, _) async {},
+      (page) async => page == 1
+          ? Page([_track('page-one')], hasNext: true)
+          : Page([later], hasNext: false),
+    );
+    addTearDown(favorites.dispose);
+
+    await favorites.sync();
+    expect(favorites.items, hasLength(2));
+    expect(favorites.contains(later), isTrue);
+  });
+
   test('removing a favorite handles an empty 204', () async {
     final fixture = _BackendFixture((_) => _json(200, _fresh.toJson()));
     addTearDown(fixture.session.dispose);

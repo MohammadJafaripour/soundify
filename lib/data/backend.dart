@@ -97,7 +97,12 @@ class Backend {
   );
 
   Future<Page<Track>> favorites(int page) async => Page.fromJson(
-    await _request('GET', 'favorites', signed: true, query: {'page': page}),
+    await _request(
+      'GET',
+      'favorites',
+      signed: true,
+      query: {'page': page, 'page_size': 50},
+    ),
     Track.fromJson,
   );
 

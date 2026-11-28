@@ -136,6 +136,14 @@ class Favorites extends ChangeNotifier {
         .toList(growable: false);
   }
 
+  Future<void> sync({bool reset = false}) async {
+    if (_disposed) return;
+    await feed.load(reset: reset);
+    while (!_disposed && feed.hasNext && !feed.loading && feed.error == null) {
+      await feed.load();
+    }
+  }
+
   Future<void> toggle(Track track) async {
     final id = track.id;
     if (!_pending.add(id)) return;

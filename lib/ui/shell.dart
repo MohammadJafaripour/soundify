@@ -30,7 +30,7 @@ class _MusicShellState extends State<MusicShell> {
       if (!mounted) return;
       unawaited(library.recent.load());
       unawaited(library.featured.load());
-      unawaited(library.favorites.feed.load());
+      unawaited(library.favorites.sync());
       unawaited(library.playlists.load());
     });
   }
