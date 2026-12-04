@@ -231,7 +231,7 @@ class _PlaylistViewState extends State<_PlaylistView> {
     try {
       await detail;
     } catch (_) {
-      // FutureBuilder shows the failure and retry action.
+      return;
     }
   }
 

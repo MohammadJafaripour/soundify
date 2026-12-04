@@ -44,11 +44,10 @@ flutter run
 
 فونت [Vazirmatn](https://github.com/rastikerdar/vazirmatn) با [مجوز OFL](assets/fonts/OFL.txt) در پروژه قرار دارد.
 
-## آزمون و APK
+## ساخت APK
 
 ```powershell
 flutter analyze
-flutter test
 flutter build apk --release --target-platform=android-arm64
 ```
 

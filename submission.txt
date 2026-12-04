@@ -9,5 +9,5 @@ https://github.com/MohammadJafaripour/soundify/blob/main/README.md
 APK امضاشدهٔ نسخهٔ v1.0.0 برای arm64-v8a
 https://github.com/MohammadJafaripour/soundify/releases/download/v1.0.0/app-release.apk
 
-ویدیوی تست روی گوشی — ۲ دقیقه و ۶ ثانیه
+ویدیوی دمو روی گوشی — ۲ دقیقه و ۱۵ ثانیه
 https://github.com/MohammadJafaripour/soundify/releases/download/v1.0.0/soundify-demo.mp4

@@ -110,7 +110,7 @@ class AuthState extends ChangeNotifier {
       try {
         await backend.logout(tokens);
       } on ApiFailure {
-        // Local credentials have already been removed.
+        return;
       }
     }
   }
